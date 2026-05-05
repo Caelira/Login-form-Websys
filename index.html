@@ -3,27 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
     <link rel="stylesheet" href="style.css">
+    <title>Login</title>
 </head>
 <body>
-    <form id="loginForm" action="#" method="post">
-        <div>
-            <label for="username">Username</label>
-            <input type="text" id="username" name="username" >
-            <div id="username-err" class="error"></div>
+    <!--Design inspired from rustcode designs-->
+    <div class="login-container">
+        <h1>LOGIN</h1>
+        
+        <div id="total-failure" style="display: none;" class="status-msg error-box">
+            <div id="failure-text">LOGIN UNSUCCESSFUL!</div>
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnY1cGlnY2wwdDF5OXlkb3B2OXpvdzRwNWY5eng0MWlmdDhwamxpYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26ybwvTX4DTkwst6U/giphy.gif" class="fail-media" alt="Success">
         </div>
-        <div>
-            <label for="password">Password</label>
-            <input type="password" id="password" name="password" >
-            <div id="pass-err" class="error"></div>
+        <div id="success-msg" style="display: none;" class="status-msg success-box">
+            <div id="success-text">LOGIN SUCCESSFUL!</div>
+            <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2hlYWZ0eGx3M3psMWI2NXJnbjJlc2dreDByZnUwMnpmMjd5ZnluNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YXCfusJYIUUpMTeqKX/giphy.gif" class="success-media" alt="Success">
         </div>
-        <div>   
-            <button type="submit">Login</button>
-        </div>  
-    </form>
-    <div id="total-failure"></div>
-    <div id="success-msg"></div>
+         <form id="loginForm" novalidate>
+            <div class="input-group">
+                <label for="username">USERNAME</label>
+                <input type="text" id="username" name="username" placeholder="Joseph Joestar">
+                <div id="username-err" class="error"></div>
+            </div>
+            
+            <div class="input-group">
+                <label for="password">PASSWORD</label>
+                <input type="password" id="password" name="password" placeholder="••••••••">
+                <div id="pass-err" class="error"></div>
+            </div>
+            
+            <button type="submit">SIGN IN</button>
+        </form>
+        <div class="footer">
+            Don't have an account? <a href="#">Sign up</a>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
